@@ -22,3 +22,12 @@ autoload -U edit-command-line
 zle -N edit-command-line
 bindkey -M vicmd v edit-command-line
 bindkey "^R" history-incremental-search-backward
+export PATH="$HOME/.local/bin:$PATH"
+
+
+# Herd injected PHP 8.5 configuration.
+export HERD_PHP_85_INI_SCAN_DIR="/Users/camilo.payan/Library/Application Support/Herd/config/php/85"
+
+
+# Herd injected PHP 8.4 configuration.
+export HERD_PHP_84_INI_SCAN_DIR="/Users/camilo.payan/Library/Application Support/Herd/config/php/84"
